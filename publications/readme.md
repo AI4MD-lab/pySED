@@ -16,7 +16,9 @@
 
 * Qikun Tian, Ruyi Li, Hongkai Zhang, Enbo Zhang, Xiong Zheng, Huimin Wang, Zhenzhen Qin, Guangzhao Qin, [Atomic-level engineering thermal transport anisotropy in C<sub>24</sub> monolayers for directional heat spreading](https://doi.org/10.70401/tx.2026.0032), Thermo-X, **3**, 202626 (2027)
 
-## 2026 (39)
+## 2026 (40)
+
+* Shipeng Zhang, Yutao Liu, Tinghong Gao, Qian Chen, Wanjun Yan, Bei Wang, Jin Huang, [Elucidating the phonon transport mechanism of enhanced thermal conductivity in SiC/graphene heterojunctions via neuroevolution potential](https://doi.org/10.1007/s10853-026-14179-5), Journal of Materials Science (2026).
 
 * Jian Luo, Yinglong Hu, Xinran Zhang, Kan Tao, Chenxuan Liu, Yanguang Zhou, Qi Wang, Hao Ma, [Interpretable Machine Learning Reveals Design Rules for Thermal-Mechanical Decoupling in Covalent Organic Frameworks](https://doi.org/10.1002/adfm.79649), Advanced Functional Materials, e79649 (2026)
 
