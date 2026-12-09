@@ -16,7 +16,9 @@
 
 * Qikun Tian, Ruyi Li, Hongkai Zhang, Enbo Zhang, Xiong Zheng, Huimin Wang, Zhenzhen Qin, Guangzhao Qin, [Atomic-level engineering thermal transport anisotropy in C<sub>24</sub> monolayers for directional heat spreading](https://doi.org/10.70401/tx.2026.0032), Thermo-X, **3**, 202626 (2027)
 
-## 2026 (40)
+## 2026 (41)
+
+* Weiyan Chen, Xiaotong Yu, Zheyu Tao, Kai Chen, Haozhe Zhang, Zhiyu Wang, Guoqing Xin, Rong Chen, Baoxing Xu, Yuan Gao, [Elastic-mismatch-controlled sensitivity of interfacial thermal conductance to compression](https://doi.org/10.1038/s41524-026-02410-5), npj Computational Materials (2026).
 
 * Shipeng Zhang, Yutao Liu, Tinghong Gao, Qian Chen, Wanjun Yan, Bei Wang, Jin Huang, [Elucidating the phonon transport mechanism of enhanced thermal conductivity in SiC/graphene heterojunctions via neuroevolution potential](https://doi.org/10.1007/s10853-026-14179-5), Journal of Materials Science (2026).
 
