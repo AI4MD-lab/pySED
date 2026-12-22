@@ -1,6 +1,8 @@
 # Publications using pySED
 
-## Preprints (4)
+## Preprints (5)
+
+* Wenwu Jiang, Hekai Bu, Wei Qiu, Yong Ni, [Nonmonotonic In-Plane Thermal Transport in Metal-Embedded Graphitic Carbon Nitride](https://arxiv.org/abs/2611.30015)
 
 * Wenwu Jiang, Hekai Bu, [Axial Thermal Transport in Transition Metal Chalcogenide Nanowires from Machine-Learning Molecular Dynamics Simulations](https://arxiv.org/abs/2611.27103)
 
@@ -16,7 +18,9 @@
 
 * Qikun Tian, Ruyi Li, Hongkai Zhang, Enbo Zhang, Xiong Zheng, Huimin Wang, Zhenzhen Qin, Guangzhao Qin, [Atomic-level engineering thermal transport anisotropy in C<sub>24</sub> monolayers for directional heat spreading](https://doi.org/10.70401/tx.2026.0032), Thermo-X, **3**, 202626 (2027)
 
-## 2026 (41)
+## 2026 (42)
+
+* Jiading Bao, Qiong Huang, Haiyu Wang, Xiao Hu, Rui Zhao, Zhuoshi Liu, Jiabing Yu, [Nanoscale Phonon Thermal Transport in GaN Nanostructures via Deep Learning Potential: A Phonon Mode-Resolved Analysis](https://doi.org/10.1016/j.physe.2026.116737), Physica E: Low-dimensional Systems and Nanostructures, 116737 (2026).
 
 * Weiyan Chen, Xiaotong Yu, Zheyu Tao, Kai Chen, Haozhe Zhang, Zhiyu Wang, Guoqing Xin, Rong Chen, Baoxing Xu, Yuan Gao, [Elastic-mismatch-controlled sensitivity of interfacial thermal conductance to compression](https://doi.org/10.1038/s41524-026-02410-5), npj Computational Materials (2026).
 
